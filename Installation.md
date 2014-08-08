@@ -15,3 +15,8 @@
 
 # Build:
 Run "make" to compile all C++ modules
+
+# Note:
+To integrate the Green's function (k-integral) parallelly with MPI when submitting job to a resource manager system, depending on the system, line 97 of "average_green.py" needs to change
+* For LSF system: `job_hostfile = 'LSB_DJOB_HOSTFILE'`
+* For PBS system: `job_hostfile = 'PBS_NODEFILE'`
