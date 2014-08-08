@@ -9,9 +9,9 @@
 # Configurations:
 * Edit file "Make.inc" to provide the paths for Python, numpy, Eigen and LAPACK
 * Edit "user_config.py" to provide 
-  1. the command for "mpirun"
-  2. the path for "pytriqs" for TRIQS impurity solver
-  3. the path for "alpspython" for ALPS impurity solver
+  - the command for "mpirun"
+  - the path for "pytriqs" for TRIQS impurity solver
+  - the path for "alpspython" for ALPS impurity solver
 
 # Build:
 Run "make" to compile all C++ modules
