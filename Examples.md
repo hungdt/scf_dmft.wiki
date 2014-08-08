@@ -1,5 +1,7 @@
 All examples are in `scf_dmft/examples`. In the current version, I put in an example for DFT+DMFT with LaTiO3 distorted structure and some python examples for producing noninteracting DOS from the input parameter (`rham.py` or tight-binding parameter)
 
+I will put in more examples in future.
+
 # Generate noninteracting DOS
 There are 3 python files
 * `calculate_dos_bethe_lattice.py`: using module `integrate_bethe_lattice` to produce the Bethe lattice DOS (just a semi-circular DOS)
