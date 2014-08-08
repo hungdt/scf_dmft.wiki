@@ -3,8 +3,8 @@
 * Python: numpy, scipy, [h5py](http://www.h5py.org/), [mpi4py](http://mpi4py.scipy.org/) (for parallel k-integral), [matplotlib](http://matplotlib.org/) (for post-process)
 * [HDF5](http://www.hdfgroup.org/HDF5/)
 * LAPACK
-* [ALPS project](http://alps.comp-phys.org/mediawiki/index.php/Main_Page): if using the ALPS CT-HYB segment solver
-* [TRIQS project](http://ipht.cea.fr/triqs/): if using the TRIQS CT-HYB matrix solver
+* [ALPS](http://alps.comp-phys.org/mediawiki/index.php/Main_Page): if using the ALPS CT-HYB segment solver
+* [TRIQS](http://ipht.cea.fr/triqs/): if using the TRIQS CT-HYB matrix solver
 
 # Configurations:
 * Edit file "Make.inc" to provide the paths for Python, numpy, Eigen and LAPACK
