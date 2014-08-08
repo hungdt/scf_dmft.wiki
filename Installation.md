@@ -1,4 +1,4 @@
-# Requirements:
+## Requirements:
 * [ALPS project](http://alps.comp-phys.org/mediawiki/index.php/Main_Page): to use the CT-HYB segment solver
 * [TRIQS project](http://ipht.cea.fr/triqs/): to use the CT-HYB matrix solver
 * [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page): for vector/matrix manipulation
