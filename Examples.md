@@ -7,14 +7,17 @@ There are 3 python files
 * `calculate_dos_tight_binding.py`: using module `integrate_tight_binding` to produce the DOS from nearest neighbor, next-nearest neighbor hoppings, ...
 
 # DMFT: LaTiO3 distorted structure
-* recompile module `integrate_dft_mlwf` to fit with this problem: edit file `integrate_dft_mlwf/integrand.h` with the following changed
+* Recompile module `integrate_dft_mlwf` to fit with this problem: edit file `integrate_dft_mlwf/integrand.h` with the following changed
  * `const int kNLayers = 4;` : 4 correlated Ti atoms
  * `const int kNCor = 3;`    : 3 t2g orbitals per Ti atom that we want to focus on
  * `const int kMSize = 12;`  : the size of the Hamiltonian matrix
 (actually the size of the matrix = the total number of bands = 4 Ti atoms x 3 t2g bands per Ti)
  * `const int kDim = 3;`     : dimensions for the integral
-* prepare the parameter files with `N_LAYERS`, `FLAVORS`, `NORB` declared to match the system. I include the sample `parms` file with self-contained descriptions for necessary parameters. Note that when DFT+DMFT is used: 
+* Prepare the parameter files with `N_LAYERS`, `FLAVORS`, `NORB` declared to match the system. I include the sample `parms` file with self-contained descriptions for necessary parameters. Note that when DFT+DMFT is used: 
  * only `N_LAYERS` is declared
  * `FLAVORS` is obtained implicitly via `DTYPE` (eg, t2g, 3band, d) (see file `init.py`)
  * `NORB` is obtained from the size of the Hamiltonian matrix (from `lto_rham.py`)
-* run the code
+* Run the code
+`/path/to/dmft.py -p parms -n NUMBER_OF_CORES_IN_USE`
+* Note that for running test: one should reduce `SWEEPS` and `NUMK` so as to produce the results quickly with less computer resource
+* The code will adjust the chemical potential to match with the given total occupancy (`DENSITY`), to run with a fixed chemical potential, put in `parms`: `MU0 = chemical potential value` and `NO_TUNEUP = 1` or `DENSITY = -1` to forbid adjusting chemical potential
