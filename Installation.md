@@ -4,7 +4,7 @@
 * [HDF5](http://www.hdfgroup.org/HDF5/)
 * LAPACK
 * [ALPS](http://alps.comp-phys.org/mediawiki/index.php/Main_Page): if using the ALPS CT-HYB segment solver
-* [TRIQS](http://ipht.cea.fr/triqs/): if using the TRIQS CT-HYB matrix solver
+* [TRIQS](http://ipht.cea.fr/triqs/): if using the TRIQS CT-HYB matrix solver (the interface at the moment works for TRIQS-1.0)
 
 # Configurations:
 * Edit file "Make.inc" to provide the paths for Python, numpy, Eigen and LAPACK
